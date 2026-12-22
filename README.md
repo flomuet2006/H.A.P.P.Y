@@ -1,93 +1,38 @@
 **English** · [Français](README.fr.md)
 
-# H.A.P.P.Y – Tools for Updating JARVIS Files  
-*Simple web‑based utilities to keep your JARVIS assistant up‑to‑date.*
+# HAPPY: downloads and updates
 
----
+**HAPPY is a personal AI assistant for Windows. You talk to it, it acts, and nothing irreversible happens without your "yes".** The assistant speaks French.
 
-![HTML](https://img.shields.io/badge/HTML-100%25-brightgreen) ![CSS](https://img.shields.io/badge/CSS-—-blue)  
+**[Download the latest version](../../releases/latest)** · [What HAPPY does, with screenshots](https://github.com/flomuet2006/Happy_framework)
 
----
+> **Project status: active development.** HAPPY is a personal project by a French software development student (BTS SIO). Expect rough edges and frequent changes.
 
-## Presentation  
+## Two repositories
 
-**Problem** – JARVIS, the personal Windows assistant, requires periodic updates of its configuration and script files. Maintaining these files manually is error‑prone and time‑consuming.  
+| | What it contains |
+|---|---|
+| **happy_release** (this one) | The Windows installers. Installed copies of HAPPY also check here for updates. |
+| **[Happy_framework](https://github.com/flomuet2006/Happy_framework)** | The source code, features, known limits and tests. |
 
-**Solution** – H.A.P.P.Y provides a lightweight HTML/CSS interface that bundles the necessary update files and lets users apply them with a single click.
+The source code can be ahead of the installer. The [releases page](../../releases) shows what you can install today.
 
----
+## Install
 
-## Main Features  
+1. Download `Happy-Setup.exe` from the [latest release](../../releases/latest) and run it (Windows 10 or 11).
+2. Create a free API key at [console.groq.com/keys](https://console.groq.com/keys).
+3. The setup assistant asks for your name, the key, your microphone and a voice.
 
-- **Web interface** (`index.html`) that lists available JARVIS update files.  
-- **One‑click deployment** – open the page in a browser and follow the on‑screen instructions.  
-- **Zero‑dependency** – pure HTML/CSS, no server or build tools required.  
+If HAPPY is already installed, it offers the update by itself.
 
----
+To check your download, compare this result with the SHA-256 checksum of the release:
 
-## Screenshots  
+```powershell
+Get-FileHash .\Happy-Setup.exe -Algorithm SHA256
+```
 
-[À COMPLÉTER: Add screenshots or GIF demonstrating the interface]
+## Good to know
 
----
-
-## Technologies  
-
-- **HTML5** – structure of the UI.  
-- **CSS3** – styling of the page.  
-
----
-
-## Architecture  
-
-The project consists of **4 files**, including **2 source files**. The entry point is `index.html`. No additional directories or assets are required.
-
----
-
-## Installation  
-
-1. Clone the repository  
-
-   ```bash
-   git clone https://github.com/flomuet2006/H.A.P.P.Y.git
-   ```
-
-2. Open `index.html` in any modern web browser.  
-
-*No build step or dependencies are needed.*
-
----
-
-## Usage  
-
-- Launch `index.html` in a browser.  
-- Follow the on‑screen instructions to download and apply the desired JARVIS update files.  
-
-*Specific usage details are currently limited to the content of `index.html`.*  
-
----
-
-## Roadmap  
-
-- [ ] Complete the README with detailed presentation, installation, and usage sections.  
-- [ ] Add screenshots or a demonstration GIF.  
-- [ ] Provide an English version of the documentation for international recruiters.  
-- [ ] Add an open‑source license (e.g., MIT).  
-- [ ] Implement automated tests.  
-- [ ] Add a `.gitignore` appropriate for HTML/CSS projects.  
-- [ ] Set up CI (GitHub Actions) to run tests on each push.  
-- [ ] Document the architecture in `docs/ARCHITECTURE.md`.  
-
----
-
-## License  
-
-[À COMPLÉTER: License information]
-
----
-
-## Author  
-
-**Flomuet2006** – <https://github.com/flomuet2006>  
-
-Demo site: <https://flomuet2006.github.io/H.A.P.P.Y/>
+- **Your data:** settings, memory and API keys are stored on your PC. Your requests, and the content needed to answer them, are sent to the online AI service you connected (Groq by default).
+- **License:** the code published in Happy_framework is under [GNU AGPL v3](https://github.com/flomuet2006/Happy_framework/blob/main/LICENSE). The installer also contains three private modules whose code is not published: the phone app, the web-browsing agent and the autonomous research missions.
+- **Former names:** HAPPY had other names before version 6.4, and some old files may still use them.

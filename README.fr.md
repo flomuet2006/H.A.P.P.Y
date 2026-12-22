@@ -1,93 +1,38 @@
 [English](README.md) · **Français**
 
-# H.A.P.P.Y – Outils pour Mettre à Jour les Fichiers JARVIS  
-*Utilitaires web simples pour garder votre assistant JARVIS à jour.*
+# HAPPY : téléchargements et mises à jour
 
----
+**HAPPY est un assistant personnel IA pour Windows. Tu lui parles, il agit, et rien d'irréversible ne se fait sans ton « oui ».**
 
-![HTML](https://img.shields.io/badge/HTML-100%25-brightgreen) ![CSS](https://img.shields.io/badge/CSS-—-blue)  
+**[Télécharger la dernière version](../../releases/latest)** · [Ce que HAPPY sait faire, en images](https://github.com/flomuet2006/Happy_framework/blob/main/README.fr.md)
 
----
+> **État du projet : en développement actif.** HAPPY est le projet personnel d'un étudiant en BTS SIO. Il reste des imperfections, et il change souvent.
 
-## Présentation  
+## Deux dépôts
 
-**Problème** – JARVIS, l'assistant personnel Windows, nécessite des mises à jour périodiques de ses fichiers de configuration et de script. La maintenance manuelle de ces fichiers est source d'erreurs et chronophage.  
+| | Ce qu'il contient |
+|---|---|
+| **happy_release** (celui-ci) | Les installeurs Windows. Les HAPPY déjà installés y cherchent aussi leurs mises à jour. |
+| **[Happy_framework](https://github.com/flomuet2006/Happy_framework/blob/main/README.fr.md)** | Le code source, les fonctions, les limites connues et les tests. |
 
-**Solution** – H.A.P.P.Y fournit une interface HTML/CSS légère qui regroupe les fichiers de mise à jour nécessaires et permet aux utilisateurs de les appliquer en un seul clic.
+Le code source peut être en avance sur l'installeur. La [page des versions](../../releases) montre ce que tu peux installer aujourd'hui.
 
----
+## Installer
 
-## Principales Fonctionnalités  
+1. Télécharge `Happy-Setup.exe` dans la [dernière version](../../releases/latest) et lance-le (Windows 10 ou 11).
+2. Crée une clé gratuite sur [console.groq.com/keys](https://console.groq.com/keys).
+3. L'assistant de démarrage demande ton prénom, la clé, ton micro et une voix.
 
-- **Interface web** (`index.html`) qui répertorie les fichiers de mise à jour JARVIS disponibles.  
-- **Déploiement en un clic** – ouvrez la page dans un navigateur et suivez les instructions à l'écran.  
-- **Zéro dépendance** – pur HTML/CSS, aucun serveur ou outil de construction requis.  
+Si HAPPY est déjà installé, il propose la mise à jour de lui-même.
 
----
+Pour vérifier ton téléchargement, compare ce résultat avec l'empreinte SHA-256 de la version :
 
-## Captures d'écran  
+```powershell
+Get-FileHash .\Happy-Setup.exe -Algorithm SHA256
+```
 
-[À COMPLÉTER : Ajouter des captures d'écran ou un GIF démontrant l'interface]
+## À savoir
 
----
-
-## Technologies  
-
-- **HTML5** – structure de l'interface utilisateur.  
-- **CSS3** – style de la page.  
-
----
-
-## Architecture  
-
-Le projet se compose de **4 fichiers**, dont **2 fichiers source**. Le point d'entrée est `index.html`. Aucun répertoire ou actif supplémentaire n'est requis.
-
----
-
-## Installation  
-
-1. Clonez le dépôt  
-
-   ```bash
-   git clone https://github.com/flomuet2006/H.A.P.P.Y.git
-   ```
-
-2. Ouvrez `index.html` dans n'importe quel navigateur web moderne.  
-
-* aucune étape de construction ni dépendance n'est nécessaire.*
-
----
-
-## Utilisation  
-
-- Lancez `index.html` dans un navigateur.  
-- Suivez les instructions à l'écran pour télécharger et appliquer les fichiers de mise à jour JARVIS souhaités.  
-
-*Les détails d'utilisation spécifiques sont actuellement limités au contenu de `index.html`.*
-
----
-
-## Feuille de route  
-
-- [ ] Compléter le README avec des sections détaillées de présentation, d'installation et d'utilisation.  
-- [ ] Ajouter des captures d'écran ou un GIF de démonstration.  
-- [ ] Fournir une version anglaise de la documentation pour les recruteurs internationaux.  
-- [ ] Ajouter une licence open‑source (par ex., MIT).  
-- [ ] Implémenter des tests automatisés.  
-- [ ] Ajouter un `.gitignore` adapté aux projets HTML/CSS.  
-- [ ] Mettre en place une CI (GitHub Actions) pour exécuter les tests à chaque push.  
-- [ ] Documenter l'architecture dans `docs/ARCHITECTURE.md`.  
-
----
-
-## Licence  
-
-[À COMPLÉTER : Informations sur la licence]
-
----
-
-## Auteur  
-
-**Flomuet2006** – <https://github.com/flomuet2006>  
-
-Site de démonstration : <https://flomuet2006.github.io/H.A.P.P.Y/>
+- **Tes données :** les réglages, la mémoire et les clés sont stockés sur ton PC. Tes demandes, et le contenu nécessaire pour y répondre, sont envoyés au service d'IA en ligne que tu as connecté (Groq par défaut).
+- **Licence :** le code publié dans Happy_framework est sous [GNU AGPL v3](https://github.com/flomuet2006/Happy_framework/blob/main/LICENSE). L'installeur contient aussi trois modules privés dont le code n'est pas publié : l'appli téléphone, l'agent qui navigue sur le web et les missions de recherche autonomes.
+- **Anciens noms :** HAPPY a porté d'autres noms avant la version 6.4, et d'anciens fichiers peuvent encore les contenir.
