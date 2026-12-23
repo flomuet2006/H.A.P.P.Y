@@ -2,11 +2,32 @@
 
 # HAPPY: downloads and updates
 
-**HAPPY is a personal AI assistant for Windows. You talk to it, it acts, and nothing irreversible happens without your "yes".** The assistant speaks French.
+**HAPPY is a personal AI assistant for Windows. You talk to it, it acts, and nothing irreversible happens without your "yes".** The assistant speaks French; four more languages arrive with version 10.2.
 
 **[Download the latest version](../../releases/latest)** · [What HAPPY does, with screenshots](https://github.com/flomuet2006/Happy_framework)
 
 > **Project status: active development.** HAPPY is a personal project by a French software development student (BTS SIO). Expect rough edges and frequent changes.
+
+![HAPPY asking for permission before an action](https://raw.githubusercontent.com/flomuet2006/Happy_framework/main/docs/images/conversation.jpg)
+
+## What HAPPY does for you
+
+| | |
+|---|---|
+| **Talk to it** | Wake word, natural offline voices, speaker recognition, five languages |
+| **Run your day** | Morning briefing, calendar, reminders, tasks, shopping list, timers, weekly review |
+| **Study** | Questions about your courses, quizzes, flashcards, lecture notes, timetable, portfolio |
+| **Control your PC** | Apps, windows, files, selected text, screen reading, routines |
+| **Look after your PC** | Live scanner, explained crashes, repairs, drivers, Boost mode |
+| **Hand it a job** | Plans, background tasks, research, web browsing, price watching |
+| **Create and code** | Mini-apps, code workshop, images, charts, GitHub, projects |
+| **Remember you** | Editable memories, searchable conversations, knowledge folder, profiles |
+| **On your phone** | App linked to the PC, notifications, live PC screen, Telegram, Discord |
+| **Connect your services** | Gmail, Google Calendar, WhatsApp, Discord, Instagram, Spotify, smart home, MCP tools |
+| **See it big** | Satellite globe, places near you, 3D objects, gestures, five moods |
+| **Stay in control** | Your yes, encrypted keys, PC protection, choice of AI, backups |
+
+The [full list of 92 capabilities](https://github.com/flomuet2006/Happy_framework#what-happy-can-do), with screenshots, is in Happy_framework. The most recent ones are marked 10.1 or 10.2 there: they need an installer of that version or later.
 
 ## Two repositories
 
